@@ -1,11 +1,11 @@
 # MacBook Watch — Alza.sk (≥36 GB RAM)
 
-**Status:** 🚫 blocked by Alza's bot protection (`http-403`) · 2026-12-22 00:43 UTC
+**Status:** 🚫 blocked by Alza's bot protection (`http-403`) · 2026-12-22 07:05 UTC
 
-> Prices below are from the last successful check, **not** current. Blocked checks in a row: **1344**.
+> Prices below are from the last successful check, **not** current. Blocked checks in a row: **1345**.
 
 ---
 
-_Checks recorded: 1344 · blocked: 1344 · fetch mode: direct_
+_Checks recorded: 1345 · blocked: 1345 · fetch mode: direct_
 
 _Updated automatically by GitHub Actions._
